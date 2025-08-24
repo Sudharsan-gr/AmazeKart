@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Store 🛒</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+        <div id="logo">
+            <h1>AmazeKart</h1>
+        </div>
+
+        <div class="navbar">
+            <ul>
+                <li><a href="">HOME</a></li>
+                <li><a href="">CONTACTS</a></li>
+                <li><a href=""> CART</a></li>
+            </ul>
+        </div>
+
+    </nav>
+  </header>
+
+  <!-- Controls -->
+  <section class="controls">
+    <input type="text" id="searchBar" placeholder="Search products...">
+
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="Electronics">Electronics</option>
+      <option value="Clothing">Clothing</option>
+      <option value="Books">Books</option>
+    </select>
+
+    <select id="sortOptions">
+      <option value="default">Sort By</option>
+      <option value="priceLowHigh">Price: Low to High</option>
+      <option value="priceHighLow">Price: High to Low</option>
+      <option value="ratingHighLow">Rating: High to Low</option>
+    </select>
+
+    <div class="price-filter">
+      <label>Max Price: ₹<span id="priceValue">50000</span></label>
+      <input type="range" id="priceRange" min="0" max="60000" step="500" value="50000">
+    </div>
+  </section>
+
+  <!-- Product Grid -->
+  <section class="product-list" id="productList"></section>
+
+   <footer>
+        <p style="color: aliceblue;">&copy copyright 2025 Designed by Sudharsan G R</p>
+        <img src="footer.jpeg" width="200px" height="40px">
+    </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
